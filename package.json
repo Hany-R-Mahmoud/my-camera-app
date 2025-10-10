@@ -19,7 +19,11 @@
     "@capacitor/cli": "^7.4.3",
     "@capacitor/core": "^7.4.3",
     "@capacitor/ios": "^7.4.3",
+    "@ebarooni/capacitor-calendar": "^7.2.0",
     "@ionic/pwa-elements": "^3.3.0",
+    "@ionic/react": "^8.7.5",
+    "@ionic/react-router": "^8.7.5",
+    "ionicons": "^8.0.13",
     "next": "15.5.4",
     "react": "19.1.0",
     "react-dom": "19.1.0"
@@ -31,6 +35,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.5.4",
+    "next-transpile-modules": "^10.0.1",
     "typescript": "^5"
   }
 }
