@@ -26,6 +26,9 @@ bash
 npm run build:static
 npx cap sync
 npx cap open android
+
+npx serve out -p 3000
+
 For development with live reload:
 
 bash

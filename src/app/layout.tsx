@@ -1,18 +1,19 @@
 import type { Metadata, Viewport } from "next";
 
 // Import Ionic CSS
-import "@ionic/react/css/core.css";
-import "@ionic/react/css/normalize.css";
-import "@ionic/react/css/structure.css";
-import "@ionic/react/css/typography.css";
-import "@ionic/react/css/padding.css";
-import "@ionic/react/css/float-elements.css";
-import "@ionic/react/css/text-alignment.css";
-import "@ionic/react/css/text-transformation.css";
-import "@ionic/react/css/flex-utils.css";
-import "@ionic/react/css/display.css";
-
-import IonicSetup from "../components/ionic-setup";
+// import "@ionic/react/css/core.css";
+// import "@ionic/react/css/normalize.css";
+// import "@ionic/react/css/structure.css";
+// import "@ionic/react/css/typography.css";
+// import "@ionic/react/css/padding.css";
+// // import "@ionic/react/css/float-elements.css";
+// import "@ionic/react/css/text-alignment.css";
+// import "@ionic/react/css/text-transformation.css";
+// import "@ionic/react/css/flex-utils.css";
+// import "@ionic/react/css/display.css";
+// import NoSSRWrapper from "@/components/no-ssr-wrapper";
+// import dynamic from "next/dynamic";
+// import NoSsrWrapper from "@/components/no-ssr-wrapper";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -33,7 +34,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <IonicSetup>{children}</IonicSetup>
+        {children}
+        {/* <NoSSRWrapper>{children}</NoSSRWrapper> */}
       </body>
     </html>
   );

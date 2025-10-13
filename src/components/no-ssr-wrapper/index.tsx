@@ -1,10 +1,27 @@
-import dynamic from "next/dynamic";
-import React from "react";
+"use client";
 
-const NonSSRWrapper = (props: { children: React.ReactNode }) => (
-  <React.Fragment>{props.children}</React.Fragment>
-);
+import React, { useEffect, useState } from "react";
+import { setupIonicReact } from "@ionic/react";
 
-export default dynamic(() => Promise.resolve(NonSSRWrapper), {
-  ssr: false,
+// Setup Ionic
+setupIonicReact({
+  mode: "ios",
 });
+
+export default function NoSSRWrapper({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  if (!isClient) {
+    return <div style={{ padding: "20px" }}>Loading...</div>;
+  }
+
+  return <>{children}</>;
+}
